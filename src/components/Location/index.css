@@ -1,0 +1,25 @@
+.location-container{
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+    background-color: #000000;
+    align-items: center;
+    justify-content: center;
+}
+.location-heading{
+    color: #FCB017;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 6px;
+}
+.location-caption{
+    color: #9A9A9A;
+    font-weight: 300;
+    font-size: 30px;
+    letter-spacing: 10px;
+    width: 300px;
+}
+.location-img{
+    height: 55vh;
+    margin-left: 400px;
+}

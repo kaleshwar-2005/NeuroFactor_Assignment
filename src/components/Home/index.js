@@ -5,6 +5,9 @@ import Menu from '../Menu'
 import Order from '../Order'
 import Book from '../Book'
 import Special from '../Specialities'
+import Chef from '../Chef'
+import Testimonials from '../Testimonials'
+import Location from '../Location'
 import './index.css'
 const Home = () => {
   return (
@@ -15,6 +18,9 @@ const Home = () => {
         <Order/>
         <Book/>
         <Special/>
+        <Chef/>
+        <Testimonials/>
+        <Location/>
     </div>
   )
 }
