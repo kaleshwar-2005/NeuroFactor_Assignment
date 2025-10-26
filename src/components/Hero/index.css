@@ -1,0 +1,65 @@
+.banner-section{
+    background-color: #000000;
+    padding: 30px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hamburger-icon{
+    height: 10vh;
+    cursor: pointer;
+}
+.view-now-btn{
+    background-color: #E3900B;
+    border: none;
+    outline: none;
+    color: #000000;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    outline: none;
+}
+.logo{
+    height: 10vh;
+}
+.middle-container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 10px;
+}
+.first-container{
+    margin: 10px;
+    height: 60vh;
+}
+.first-container-heading{
+    color: azure;
+    width: 320px;
+    font-weight: 400;
+}
+.order-now-btn{
+    color: azure;
+    border: 1px solid azure;
+    background-color: transparent;
+    padding: 10px;
+    width: 100px;
+    outline: none;
+    cursor: pointer;
+}
+.pan-img{
+    height: 80vh;
+}
+.icon-container{
+    color: azure;
+    background-color: #141313;
+    padding: 10px;
+    border-radius: 80px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}

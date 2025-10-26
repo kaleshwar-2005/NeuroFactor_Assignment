@@ -1,0 +1,36 @@
+.menu-section{
+    background-image: url('https://res.cloudinary.com/dqomsrhj6/image/upload/v1761458039/proj_yffnhu.png');
+    height: 100vh;
+    background-size: cover;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.heading{
+    color: rgba(255, 93, 5, 0.688);
+    font-weight: 600;
+}
+.text{
+    color: azure;
+    width: 500px;
+    text-align: center;
+    font-weight: 400;
+}
+.images-container{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+    margin-top: 100px;
+}
+.image{
+    height: 40vh;
+}
+.explore-btn{
+    border: 1px solid #9A9A9A;
+    color: azure;
+    cursor: pointer;
+    background-color: transparent;
+    padding: 10px;
+    margin-top: 50px;
+}

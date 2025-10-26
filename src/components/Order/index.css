@@ -1,0 +1,35 @@
+.bg-container{
+    background-image: url('https://res.cloudinary.com/dqomsrhj6/image/upload/v1761480810/proj2_c0tjnj.png');
+    height: 100vh;
+    background-size: cover;
+}
+.head-section{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.heading{
+    color: #ff8400;
+    margin-left: 120px;
+}
+.text{
+    color: azure;
+    font-weight: 200;
+}
+.img{
+    height: 30vh;
+}
+.paragraph{
+    color: #CACACA;
+    width: 400px;
+    margin-left: 120px;
+}
+.order-btn{
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding: 10px;
+    outline: none;
+    cursor: pointer;
+    background-color: transparent;
+    margin-left: 120px;
+}

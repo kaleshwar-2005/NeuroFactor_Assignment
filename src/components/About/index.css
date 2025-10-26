@@ -1,0 +1,33 @@
+.left-img{
+    width: 50vw;
+}
+.about-section{
+    display: flex;
+}
+.text-container{
+    width: 50vw;
+    background-color: #ff9f04;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+}
+.heading{
+    font-size: 10px;
+    font-weight: 300;
+    color: black;
+}
+.text{
+    font-weight: 300;
+    width: 350px;
+    margin-top: 0;
+    color: black;
+}
+.know-more-btn{
+    border: 1px solid;
+    background-color: transparent;
+    padding: 10px;
+    width: 100px;
+    cursor: pointer;
+    outline: none;
+}
