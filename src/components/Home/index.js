@@ -8,6 +8,8 @@ import Special from '../Specialities'
 import Chef from '../Chef'
 import Testimonials from '../Testimonials'
 import Location from '../Location'
+import Community from '../Community'
+import Footer from '../Footer'
 import './index.css'
 const Home = () => {
   return (
@@ -21,6 +23,8 @@ const Home = () => {
         <Chef/>
         <Testimonials/>
         <Location/>
+        <Community/>
+        <Footer/>
     </div>
   )
 }

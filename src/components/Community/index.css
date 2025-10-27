@@ -1,0 +1,31 @@
+.community-container{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    align-items: center;
+    background-color: #000000;
+    height: 100vh;
+    background-size: cover;
+}
+.community-heading{
+    color: #FCB017;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 6px;
+}
+.community-caption{
+    font-weight: 300;
+    letter-spacing: 20px;
+    color: #9A9A9A;
+    font-size: 20px;
+    width: 300px;
+    text-align: center;
+}
+.images-container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.community-img{
+    height: 40vh;
+}
